@@ -1,0 +1,64 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+:root {
+    --boloCenoura: #fc5656;
+}
+
+*{
+    margin: 0 auto;
+    /* centralização */
+}
+body{
+    background-color: #9b2400;
+    padding: 20px;
+    background:
+        linear-gradient(135deg, #e67e22 25%, transparent 25%) 0 0/32px 32px, /* cenoura */
+        linear-gradient(225deg, #d35400 25%, transparent 25%) 0 0/32px 32px, /* cenoura mais escura */
+        linear-gradient(45deg, #8e5b2f 25%, transparent 25%) 0 0/32px 32px, /* bolo assado */
+        linear-gradient(315deg, #5d3a1a 25%, transparent 25%) 0 0/32px 32px, /* chocolate */
+        var(--boloCenoura);
+}
+main{
+    max-width: 700px; /* máximo de largura na tela */
+    position: relative;
+    background-color: #ff7d1f;
+    padding: 10px; /* desgrudar elementos das bordas */
+    border-radius: 10px; /* arredondar bordas */
+    box-shadow: 5px 5px 15px #2c2c2c; /* sombras valores positivos são direita e rodapé (X,Y,Fumaça) */
+}
+img{
+    border-radius: 15px; /* arredondamento da imagem */
+    max-width: 100%; /* máximo de largura na tela */
+}
+h1 {
+  font-family: "Poppins", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  text-shadow: 1px 1px 5px #2e2e2e;
+  color: #000000;
+}
+p {
+  font-family: "Poppins", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+}
+/* 
+Usar AG aplica em todas as tags do doc
+Usar classe, aplica apenas onde tiver classe - pode repetir - chamada .classe
+Usar ID, aplica em ID único - #id
+*/
+/* tag ou classe */
+.poppins-bold {
+  font-family: "Poppins", sans-serif;
+  font-weight: 600;
+  font-style: normal;
+  padding: 10px 0;
+  text-shadow: 1px 1px 5px #2e2e2e;
+  color: #000000;
+}
+#footer{
+    max-width: 700px;
+    text-align: center;
+    line-height: 80px;
+    color:#000000;
+}
